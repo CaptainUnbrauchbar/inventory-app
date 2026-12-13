@@ -17,7 +17,8 @@ Daten in D1 (SQLite), Bilder in R2.
 
 ## Arbeitsweise
 
-- **main ist geschützt** (Ruleset „main branch protected“): nur per Pull Request, und die Pflicht-Checks
+- **main ist geschützt** (Ruleset „main branch protected“, gleiche Regeln wie „main push protected“ in der
+  Druckwarteschlange): nur per Pull Request, und die Pflicht-Checks
   `check (Node 24)` und `check (Node lts/*)` aus `ci.yml` müssen grün sein. Kein Force-Push, kein Löschen. Eine
   Freigabe ist nicht nötig, weil man eigene PRs auf GitHub nicht selbst freigeben kann. Fremde PRs (Dependabot,
   Mitwirkende) vor dem Merge selbst prüfen; `.github/CODEOWNERS` trägt den Maintainer dort als Reviewer ein.

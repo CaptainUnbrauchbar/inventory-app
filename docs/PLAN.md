@@ -818,6 +818,7 @@ Gleicher Stand wie `printing-queue-app` (dort v1.0.0 per Release-Workflow deploy
   Solo-Betrieb umgestellt: 0 Freigaben, dafür die CI-Checks `check (Node 24)` und `check (Node lts/*)` als Pflicht.
   Grund: Eigene PRs kann man auf GitHub nicht selbst freigeben, PR #2 und #3 gingen deshalb nur über die
   Admin-Ausnahme. Die Ausnahme bleibt für Notfälle. Geprüft: PR #4 war danach mit grüner CI ohne Review mergebar.
+  Die Druckwarteschlange hat am selben Abend dieselben Regeln bekommen.
 - **Abnahme (✔ 2026-12-13):**
   - CI auf GitHub grün mit Node 24 und LTS. Der erste Lauf startete nicht: Im noch privaten Repo blockierte die
     GitHub-Abrechnung die Jobs; nach dem Veröffentlichen laufen sie (öffentliche Repos sind frei).
