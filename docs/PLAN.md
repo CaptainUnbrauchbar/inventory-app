@@ -813,8 +813,11 @@ Gleicher Stand wie `printing-queue-app` (dort v1.0.0 per Release-Workflow deploy
 - **`.vscode/settings.json`:** nur Explorer-Gruppierung (File Nesting) der Konfigurationsdateien.
 - **Version 1.0.0**, Tag `v1.0.0` mit Kurzbeschreibung; der Workflow deployt sie.
 - **`.github/CODEOWNERS`:** alle Dateien bei `@CaptainUnbrauchbar`. Dazu das Ruleset „main branch protected“
-  (Repo-Einstellung, gleiche Regeln wie „main push protected“ in der Druckwarteschlange: nur per Pull Request,
-  Code-Owner-Review, kein Force-Push, kein Löschen), seit das Repo öffentlich ist (2026-12-13).
+  (Repo-Einstellung), seit das Repo öffentlich ist (2026-12-13): nur per Pull Request, kein Force-Push, kein
+  Löschen. Zuerst mit Code-Owner-Review wie „main push protected“ in der Druckwarteschlange. Noch am 2026-12-13 auf
+  Solo-Betrieb umgestellt: 0 Freigaben, dafür die CI-Checks `check (Node 24)` und `check (Node lts/*)` als Pflicht.
+  Grund: Eigene PRs kann man auf GitHub nicht selbst freigeben, PR #2 und #3 gingen deshalb nur über die
+  Admin-Ausnahme. Die Ausnahme bleibt für Notfälle. Geprüft: PR #4 war danach mit grüner CI ohne Review mergebar.
 - **Abnahme (✔ 2026-12-13):**
   - CI auf GitHub grün mit Node 24 und LTS. Der erste Lauf startete nicht: Im noch privaten Repo blockierte die
     GitHub-Abrechnung die Jobs; nach dem Veröffentlichen laufen sie (öffentliche Repos sind frei).

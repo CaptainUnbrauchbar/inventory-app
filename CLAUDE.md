@@ -11,16 +11,19 @@ Daten in D1 (SQLite), Bilder in R2.
 > API-Tokens in der App (2026-12-12) sind lokal abgenommen und deployt (2026-12-12, Migrationen 0005–0008 remote).
 > `npm run deploy` spielt ausstehende Migrationen seitdem selbst ein. Seit 2026-12-13 öffentlich auf GitHub und
 > **v1.0.0** per Release-Workflow deployt: README mit Screenshots und KI-Hinweis, MIT-Lizenz, CI, Release-Workflow,
-> Dependabot, CODEOWNERS mit Ruleset auf main, Akzentfarbe in `app.config.ts`.
+> Dependabot, CODEOWNERS, Ruleset auf main (Pull Request mit grüner CI), Akzentfarbe in `app.config.ts`.
 > Abweichungen vom Plan: [docs/PLAN.md](docs/PLAN.md), Abschnitte „Abweichungen vom Plan“ (Phase 1: A1–A8,
 > Phase 2: B1–B10, Phase 3: C1–C21).
 
 ## Arbeitsweise
 
-- **main ist geschützt** (Ruleset „main branch protected“, wie in der Druckwarteschlange): nur per Pull Request mit
-  Freigabe durch den Code Owner (`.github/CODEOWNERS`), kein Force-Push, kein Löschen. Änderungen deshalb auf einem
-  Branch committen; Push und Pull Request nur nach Rückfrage. Deployt wird erst, was auf main ist (Release-Tag),
-  nicht aus Branches.
+- **main ist geschützt** (Ruleset „main branch protected“): nur per Pull Request, und die Pflicht-Checks
+  `check (Node 24)` und `check (Node lts/*)` aus `ci.yml` müssen grün sein. Kein Force-Push, kein Löschen. Eine
+  Freigabe ist nicht nötig, weil man eigene PRs auf GitHub nicht selbst freigeben kann. Fremde PRs (Dependabot,
+  Mitwirkende) vor dem Merge selbst prüfen; `.github/CODEOWNERS` trägt den Maintainer dort als Reviewer ein.
+  Wer Jobnamen oder Node-Versionen in `ci.yml` ändert, muss die Pflicht-Checks im Ruleset mit anpassen, sonst wartet
+  jeder PR auf einen Check, der nie kommt. Änderungen deshalb auf einem Branch committen; Push und Pull Request nur
+  nach Rückfrage. Deployt wird erst, was auf main ist (Release-Tag), nicht aus Branches.
 - **Releases:** Jeder gepushte Tag `v*` deployt über `.github/workflows/release.yml` (Version in `package.json` muss
   zum Tag passen, prüft, spielt D1-Migrationen ein, deployt, legt dann das GitHub-Release mit der Tag-Nachricht an).
   Ablauf: `npm version X.Y.Z --no-git-tag-version`, committen, `git tag -a vX.Y.Z -m "…"`. Pushen nur nach

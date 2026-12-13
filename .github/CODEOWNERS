@@ -1,3 +1,4 @@
-# Alle Dateien gehören dem Maintainer: Pull Requests auf main brauchen seine Freigabe
-# (Ruleset „main branch protected“: nur per Pull Request, Code-Owner-Review erforderlich).
+# Alle Dateien gehören dem Maintainer. Bei fremden Pull Requests (Dependabot, Mitwirkende) trägt GitHub ihn
+# deshalb als Reviewer ein. Pflicht ist eine Freigabe nicht: Das Ruleset „main branch protected“ verlangt einen
+# Pull Request mit grüner CI, weil man eigene PRs nicht selbst freigeben kann.
 * @CaptainUnbrauchbar
