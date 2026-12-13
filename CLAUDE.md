@@ -12,8 +12,9 @@ Daten in D1 (SQLite), Bilder in R2.
 > `npm run deploy` spielt ausstehende Migrationen seitdem selbst ein. Seit 2026-12-13 öffentlich auf GitHub und
 > **v1.0.0** per Release-Workflow deployt: README mit Screenshots und KI-Hinweis, MIT-Lizenz, CI, Release-Workflow,
 > Dependabot, CODEOWNERS mit Ruleset auf main, Akzentfarbe in `app.config.ts`.
-> Phase 4 (Mehrsprachigkeit, 2026-12-13) ist auf `feat/mehrsprachigkeit` umgesetzt und lokal abgenommen (PR #6, CI grün);
-> Handytest offen. Diese Instanz bleibt per `app.config.local.json` deutsch.
+> Phase 4 (Mehrsprachigkeit, 2026-12-13) ist lokal abgenommen und auf main (PR #6), aber noch nicht deployt; Handytest
+> offen. Diese Instanz bleibt per `app.config.local.json` deutsch; vor dem nächsten Release braucht die GitHub-Variable
+> `APP_CONFIG_JSON` `"language": "de"` (docs/DEPLOY.md).
 > Abweichungen vom Plan: [docs/PLAN.md](docs/PLAN.md), Abschnitte „Abweichungen vom Plan“ (Phase 1: A1–A8,
 > Phase 2: B1–B10, Phase 3: C1–C21, Phase 4: D1–D6).
 

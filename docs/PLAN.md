@@ -11,7 +11,7 @@ dieses Dokument enthält die konkreten Aufgaben, Detailentscheidungen und Abnahm
 | 1 | Fundament: Setup, Wrangler, D1-Migrationen, Seed, API, Tests | ✅ abgeschlossen 2026-12-11 |
 | 2 | Kern-UI: Mobile + Desktop, Suche, Quick-Actions, Formular, Filament | ✅ abgeschlossen 2026-12-11 |
 | 3 | PWA & Extras: Bilder/R2, QR-Scanner, Etiketten, Login, Offline-Cache | 🔧 Code fertig, lokal abgenommen und deployt (2026-12-11, inkl. Ergänzung Kategorien/Spulen und Migration 0004 remote); Handy-, Druck- und Installationstest offen. Ergänzungen vom 2026-12-12 (Anmeldung, Preise, Filament-Namen, API-Tokens) deployt, Migrationen 0005–0008 remote. Veröffentlichung auf GitHub und Akzentfarbe (2026-12-13) siehe unten |
-| 4 | Mehrsprachigkeit: Englisch als Standard, Deutsch, Sprache je Konto | 🔧 Go und Umsetzung 2026-12-13 (Branch `feat/mehrsprachigkeit`), lokal abgenommen, PR #6 mit grüner CI; Handytest offen |
+| 4 | Mehrsprachigkeit: Englisch als Standard, Deutsch, Sprache je Konto | 🔧 Go und Umsetzung 2026-12-13, lokal abgenommen, auf main (PR #6), noch nicht deployt; Handytest offen |
 
 ## Arbeitsweise
 
